@@ -1,0 +1,7 @@
+name: echo-api
+description: Go echo REST API on local Kind cluster with KEDA autoscaling
+runtime:
+  name: python
+  options:
+    toolchain: uv
+    virtualenv: .venv

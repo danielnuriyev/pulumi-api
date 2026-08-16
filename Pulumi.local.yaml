@@ -1,0 +1,10 @@
+config:
+  echo-api:kubeconfig: ../pulumi-kind/.kubeconfig
+  echo-api:host: echo-api.local
+  echo-api:image: echo-api:local
+  echo-api:cpuCores: "2"
+  echo-api:maxReplicas: "3"
+  echo-api:bootstrapIngress: "true"
+  echo-api:bootstrapKeda: "true"
+  echo-api:prometheusService: kube-prometheus-prometheus.monitoring.svc.cluster.local:9090
+encryptionsalt: v1:kt+6Ibpwadg=:v1:03nY9qdZq/Dk24LO:223VNYygZl3j+j0tctF251dYTkXX9g==

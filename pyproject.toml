@@ -1,0 +1,9 @@
+[project]
+name = "pulumi-api"
+version = "0.1.0"
+description = "Go echo REST API on local Kind cluster via Pulumi"
+requires-python = ">=3.14"
+dependencies = [
+    "pulumi>=3.255.0",
+    "pulumi-kubernetes>=4.33.0",
+]
